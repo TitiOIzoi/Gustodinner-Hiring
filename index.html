@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PR Manager Hiring - Gusto Diner</title>
+    <title>PR/Entertainer Hiring - Gusto Diner</title>
     <style>
         * {
             margin: 0;
@@ -35,10 +35,10 @@
         
         .hero-image {
             width: 100%;
-            height: 300px;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400"><rect width="800" height="400" fill="%23333"/><circle cx="400" cy="200" r="100" fill="%2300ff00" opacity="0.3"/><text x="400" y="200" text-anchor="middle" fill="%2300ff00" font-size="40" font-weight="bold">GUSTO</text><text x="400" y="240" text-anchor="middle" fill="%2300ff00" font-size="20">DINER</text></svg>') center/cover;
+            height: 350px;
+            background: url('https://i.imgur.com/QTc0IV0.jpeg') center/cover;
             position: relative;
-            background-color: #222;
+            background-color: #1a1a1a;
         }
         
         .hero-overlay {
@@ -47,7 +47,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: linear-gradient(45deg, rgba(0, 255, 0, 0.1), rgba(0, 0, 0, 0.7));
+            background: linear-gradient(45deg, rgba(0, 0, 0, 0.6), rgba(0, 255, 0, 0.1));
             display: flex;
             align-items: center;
             justify-content: center;
@@ -192,7 +192,7 @@
             text-decoration: none;
             font-weight: bold;
             font-size: 1.1rem;
-            margin-top: 20px;
+            margin: 10px;
             transition: all 0.3s ease;
             box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
         }
@@ -203,23 +203,32 @@
             box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
         }
         
-        .whatsapp-icon {
-            font-size: 1.3rem;
-            animation: bounce 2s infinite;
-            display: inline-block;
+        .location-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: #4285F4;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(66, 133, 244, 0.3);
         }
         
-        .whatsapp-svg {
+        .location-btn:hover {
+            background: #3367D6;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(66, 133, 244, 0.4);
+        }
+        
+        .whatsapp-svg, .location-svg {
             width: 24px;
             height: 24px;
             fill: currentColor;
-            animation: bounce 2s infinite;
-        }
-        
-        @keyframes bounce {
-            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
-            40% { transform: translateY(-5px); }
-            60% { transform: translateY(-3px); }
         }
         
         .glow-effect {
@@ -244,6 +253,27 @@
         @keyframes scan {
             0% { transform: translateX(-100%); }
             100% { transform: translateX(100%); }
+        }
+        
+        @media (max-width: 768px) {
+            .whatsapp-svg, .location-svg {
+                width: 28px;
+                height: 28px;
+            }
+            
+            .whatsapp-btn, .location-btn {
+                padding: 18px 35px;
+                font-size: 1.1rem;
+                margin: 8px;
+            }
+            
+            .brand-logo h1 {
+                font-size: 3rem;
+            }
+            
+            .job-title {
+                font-size: 2rem;
+            }
         }
     </style>
 </head>
@@ -283,14 +313,8 @@
             <div class="benefits">
                 <div class="benefit-card">
                     <div class="benefit-icon">💵</div>
-                    <h4>Gaji Harian / Daily Pay</h4>
-                    <p><strong>RM100 sehari / per day</strong></p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">💰</div>
-                    <h4>Komisen / Commission</h4>
-                    <p><strong>RM10 per 10 hits</strong><br>
-                    <small>(>201 barrel = RM12)</small></p>
+                    <h4>Potensi Pendapatan / Potential Income</h4>
+                    <p><strong>RM4,000 - RM8,000 sebulan / monthly</strong></p>
                 </div>
                 <div class="benefit-card">
                     <div class="benefit-icon">🏠</div>
@@ -315,16 +339,25 @@
                     </div>
                     <div class="contact-item">
                         <span>📍</span>
-                        <strong> IPOH </strong>
+                        <strong>Ipoh, Perak</strong>
                     </div>
                 </div>
                 
-                <a href="https://wa.me/60146211263?text=Hi!%20Saya%20berminat%20dengan%20jawatan%20Public%20Relation%20/%20Entertainer%20di%20Gusto%20Diner.%20Boleh%20kongsikan%20maklumat%20lanjut?%20/%20I%27m%20interested%20in%20the%20Public%20Relation%20/%20Entertainer%20position%20at%20Gusto%20Diner.%20Could%20you%20share%20more%20details?" class="whatsapp-btn" target="_blank">
-                    <svg class="whatsapp-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
-                    </svg>
-                    <span>Apply via WhatsApp / Mohon melalui WhatsApp</span>
-                </a>
+                <div style="margin-top: 20px;">
+                    <a href="https://wa.me/60146211263?text=Hi!%20I%27m%20interested%20in%20the%20Public%20Relation%20/%20Entertainer%20position%20at%20Gusto%20Diner.%20Could%20you%20share%20more%20details?" class="whatsapp-btn" target="_blank">
+                        <svg class="whatsapp-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+                        </svg>
+                        <span>Apply via WhatsApp</span>
+                    </a>
+                    
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gusto+Diner%2C+1%2C+Jln+Lapangan+Symphony%2C+Lapangan+Symphony+Business+Park%2C+31350+Ipoh%2C+Perak" class="location-btn" target="_blank">
+                        <svg class="location-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+                        </svg>
+                        <span>View Location</span>
+                    </a>
+                </div>
             </div>
         </div>
     </div>
